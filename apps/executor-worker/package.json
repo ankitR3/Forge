@@ -9,5 +9,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "dockerode": "^5.0.1",
+    "dotenv": "^17.4.2",
+    "ioredis": "^5.11.1"
+  },
+  "devDependencies": {
+    "@forge/db": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/dockerode": "^4.0.1"
+  }
 }
