@@ -5,7 +5,7 @@ import { getJobController } from '../controllers/execution/getJob.controller';
 
 const router: Router = Router();
 
-router.post('/execute', authMiddleware, submitJobController);
-router.get('/execute/:id', authMiddleware, getJobController);
+router.post('/', authMiddleware, submitJobController);
+router.get('/:id', authMiddleware, getJobController);
 
 export default router;

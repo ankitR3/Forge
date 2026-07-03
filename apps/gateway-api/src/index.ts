@@ -30,7 +30,7 @@ app.get('/health', (req, res) => {
 })
 
 app.use('/api/v1/auth', authRouter);
-app.use('/api/v1', executionRouter);
+app.use('/api/v1/execute', executionRouter);
 
 const server = http.createServer(app);
 new ForgeWebSocket(server);
